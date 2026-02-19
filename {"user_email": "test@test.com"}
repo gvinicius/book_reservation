@@ -1,0 +1,15 @@
+HTTP/1.1 303 See Other
+x-frame-options: SAMEORIGIN
+x-xss-protection: 0
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: strict-origin-when-cross-origin
+content-type: text/html; charset=utf-8
+location: http://localhost:3001/books/1
+cache-control: no-cache
+set-cookie: _book_reservations_session=2tyk9py5v%2FiEp%2BsehELP2oyKMNDF6w7S87nSaEJoEqbup4RXpMinA0p8YaHZwxxJPMldR08MohOIziXWU5KHzgU3gQlMwZpLujxBMpHa6OMLjcVbAScQETAyJImTH2cfyuWADlKQdDjCtHbSgR0SMiQxGLIDQ6HpTKoceQm7%2FD75YcNs8KuvRFbtwKjiJq0tgmPOfCkD7L85MMVv5ZiLA3ZYSXlUaH%2BwnUIxskBXBq9j%2FBgXYhRZIDshkdADwc8aRvEB1LH5xP5RHh4anxYjLsPI3BBXOK0Rsh8PYImAGlsV%2FXqlZhDyBuAX%2BYLufDi8f6VqEGw9--Ly9H2dFcWptJH6EA--ML0AxERYHDm55GQEnbpeKQ%3D%3D; path=/; httponly; samesite=lax
+x-request-id: 9dd792d8-7ea2-485b-a12f-66d8d83c8e37
+x-runtime: 0.048185
+server-timing: start_processing.action_controller;dur=0.01, sql.active_record;dur=2.26, instantiation.active_record;dur=1.13, unpermitted_parameters.action_controller;dur=0.00, start_transaction.active_record;dur=0.00, transaction.active_record;dur=4.14, redirect_to.action_controller;dur=0.49, process_action.action_controller;dur=13.18
+content-length: 0
+
